@@ -1,0 +1,12 @@
+--- FILE HASHES (RIPEMD-160) ---
+Cargo.toml: a954d2c15ebb9840ead75a010cbcb553943f48ee
+LICENSE: 304c26c26e8af4d60f1e0818baa73f8ac9b511fd
+Official-Nym-Logos\Nym-community.png: 16e36ac862bc04aec84804d9d8f2b8a58de074bb
+Official-Nym-Logos\Nym-team.png: a893f3889455c774536774056004150e12cba7bf
+README.md: 5061d781aa376016ab4eee0127d1854c64717b97
+img\1.png: feceb591a1b1ec99a6ac1b40d3b77eb9268b37d3
+img\2.png: 9146a934e56b3d52eeb4a28d7de8f0c61d94b4aa
+src\main.rs: f59e9c434c506f220b67f55d50fe2668a35c969d
+
+--- ROOT HASH (RIPEMD-160) ---
+4c4c7ed043ba7969056381d0b21a55c775a3a9fa
